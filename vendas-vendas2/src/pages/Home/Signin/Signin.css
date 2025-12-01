@@ -9,7 +9,7 @@
   
   .card {
     padding: 2rem;
-    border: 1px solid #ddd;
+    border: 1px solid #e4dfdf;
     border-radius: 8px;
     background: #fff;
     width: 400px;
@@ -20,11 +20,11 @@
   .card h2 {
     font-size: 1.3rem;
     margin-bottom: 1.2rem;
-    color: #222;
+    color: #131212;
   }
   
   .card p {
-    color: #666;
+    color: #7e7e7e;
     font-size: 0.9rem;
     margin-bottom: 2rem;
   }
@@ -47,7 +47,7 @@
   
   .google {
     background: #fff;
-    border: 1px solid #ddd;
+    border: 1px solid #ae4ce7;
   }
   
   .facebook {
@@ -60,7 +60,7 @@
     align-items: center;
     text-align: center;
     margin: 1.5rem 0;
-    color: #888;
+    color: #646d61;
     font-size: 0.85rem;
   }
   
@@ -68,7 +68,7 @@
   .divider::after {
     content: '';
     flex: 1;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #5f8d5a;
   }
   
   /*selecione a classe divider somente se ela tiver algum conteúdo dentro*/
@@ -85,14 +85,14 @@
     text-align: left;
     margin-bottom: 0.3rem;
     font-size: 0.9rem;
-    color: #444;
+    color: #2b2b2b;
   }
   
   .card input {
     width: 100%;
     padding: 0.8rem;
     margin-bottom: 1.2rem;
-    border: 1px solid #ddd;
+    border: 1px solid #cb9af3;
     border-radius: 6px;
     font-size: 1rem;
   }
@@ -120,13 +120,13 @@
   }
   
   .register a {
-    color: #6a0dad;
+    color: #7517b8;
     text-decoration: none;
   }
   
   .terms {
     font-size: 12px;
-    color: #777;
+    color: #5e7055;
     margin-top: 10px;
     max-width: 400px;
     text-align: center;
